@@ -7,6 +7,9 @@ I have uploaded the data given with the problem statement in google drive and re
 
 ## Data Cleaning:
 After reading the data, I analyzed the data info in order to clean the unnecessary data. I dropped the unnecessary columns which will not be useful in the analysis part.
+![Screen Shot 2020-08-28 at 10 51 34 PM](https://user-images.githubusercontent.com/22124420/91628352-7076a500-e984-11ea-8d86-b4618b2a8fcc.png)
+
+![Screen Shot 2020-08-28 at 10 51 54 PM](https://user-images.githubusercontent.com/22124420/91628354-71a7d200-e984-11ea-9fc4-6cd67a529ade.png)
 
 ## Data Analysis Tasks:
 
@@ -25,8 +28,16 @@ _Observation:_ It seems that there is a close relationship between the column fr
 * **Correlation**
 Here I made a heat map which shows the correlation between the columns with each other in the data.
 
+![Screen Shot 2020-08-28 at 10 53 40 PM](https://user-images.githubusercontent.com/22124420/91628355-72406880-e984-11ea-86be-4f76b35015cb.png)
+
+![Screen Shot 2020-08-28 at 10 54 48 PM](https://user-images.githubusercontent.com/22124420/91628356-72d8ff00-e984-11ea-886e-b493aef79f95.png)
 
 _Observation:_ The texture_mean column closely relates with texture_worst, compactness_worst, area_worst among others.
+
+* **Creating Github repo:**
+Finally I created the github repository and imported all the code from google collab to the repository:
+
+![Screen Shot 2020-08-28 at 10 50 28 PM](https://user-images.githubusercontent.com/22124420/91628350-6f457800-e984-11ea-9488-0f208de7bf8e.png)
 
 ## Learnings:
 I have closely learned the various types of analysis that can be performed on the given data set and how it is done at the basic level.
